@@ -1,0 +1,10 @@
+{
+    "javafx.lib": "D:/vaish/Documents/JavaFX Libraries/javafx-sdk-25/lib",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-23",
+            "path": "D:/JDK java",
+            "default": true
+        }
+    ]
+}

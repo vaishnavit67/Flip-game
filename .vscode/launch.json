@@ -1,0 +1,26 @@
+{
+    "version": "1.0.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "TestFX",
+            "request": "launch",
+            "mainClass": "main.java.app.TestFX",
+            "projectName": "Flip Game_71a33d6c"
+        },
+        {
+            "type": "java",
+            "name": "TestFX",
+            "request": "launch",
+            "mainClass": "main.java.app.TestFX",
+            "projectName": "Flip Game_372eec20"
+        },
+        {
+            "type": "java",
+            "name": "Run FlipGameApp",
+            "request": "launch",
+            "mainClass": "app.FlipGameApp",
+            "vmArgs": "--module-path \"D:/vaish/Documents/JavaFX Libraries/javafx-sdk-25/lib\" --add-modules=javafx.controls,javafx.fxml"
+        }
+    ]
+}
